@@ -1,0 +1,15 @@
+{
+  "username": "DeepNM",
+  "email": "deep.mathawala@gmail.com",
+  "gender": "Male",
+  "hobbies": [
+    "Reading",
+    "Traveling",
+    "Gaming"
+  ],
+  "profilePic": "/uploads/1756223453845_1855142.jpg",
+  "otherPics": [
+    "/uploads/1756223453847_658475.jpg",
+    "/uploads/1756223453847_1680685.jpg"
+  ]
+}
